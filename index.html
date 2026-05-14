@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>Olshop J-PEG</title>
+    <link rel="icon" type="image/png" href="images/logojpeg.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-container">
+        <!-- GROUP KIRI: HAMBURGER + LOGO -->
+        <div class="nav-left-group">
+            <button class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="logo">
+                <img src="images/logojpeg.png" alt="J-PEG Logo" class="logo-img">
+                J-PEG
+                <span class="logo-tag">Olshop J-PEG</span>
+            </div>
+        </div>
+        
+        <!-- MENU NAVIGASI (Desktop & Mobile) -->
+        <ul class="nav-menu" id="navMenu">
+            <!-- Header Mobile: Logo di atas menu -->
+            <div class="nav-menu-header">
+                <div class="nav-menu-logo">
+                    <img src="images/logojpeg.png" alt="J-PEG Logo" class="nav-logo-img">
+                    <span class="nav-logo-text">J-PEG</span>
+                </div>
+            </div>
+            
+            <!-- Menu Links -->
+            <li><a href="#home" class="nav-link active"><i class="fas fa-home"></i> Beranda</a></li>
+            <li><a href="#tentang" class="nav-link"><i class="fas fa-info-circle"></i> Tentang</a></li>
+            <li><a href="#profil" class="nav-link"><i class="fas fa-users"></i> Profil Tim</a></li>
+            <li><a href="#produk" class="nav-link"><i class="fas fa-box-open"></i> Produk</a></li>
+            <li><a href="#galeri" class="nav-link"><i class="fas fa-images"></i> Galeri</a></li>
+            
+            <!-- Footer Mobile: Powered by di bawah menu -->
+            <div class="nav-menu-footer">
+                <div class="nav-powered-by">
+                    <i class="fas fa-bolt"></i> Powered by Olshop J-PEG
+                </div>
+            </div>
+        </ul>
+    </div>
+</header>
+
+    <main>
+        <!-- BANNER CAROUSEL DENGAN GAMBAR -->
+        <section id="home" class="banner-carousel">
+            <div class="carousel-container">
+                <div class="carousel-slides" id="carouselSlides">
+                    <div class="carousel-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/coursel9.png');">
+                        <div class="carousel-content">
+                            <span class="badge"><i class="fas fa-leaf"></i> Varian Biasa</span>
+                            <h1>Jasuke  <span class="highlight">Jagung Susu Keju</span></h1>
+                            <p>Perpaduan Jagung yang manis, Susu yang creamy, dan Keju yang membuat rasa lebih gurih!</p>
+                            <div class="natural-badge"><i class="fas fa-check-circle"></i> 100% Alami Gula Lempeng</div>
+                            <a href="#produk" class="btn-primary"><i class="fas fa-shopping-cart"></i> Lihat Produk</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/coursel1.png');">
+                        <div class="carousel-content">
+                            <span class="badge"><i class="fas fa-leaf"></i> Varian Spesial</span>
+                            <h1>J-PEG<span class="highlight">Jasuke Creamy Pandan Ekstra Gula Lempeng</span></h1>
+                            <p> Perpaduan jagung manis, keju creamy, dan aroma pandan alami yang dipermanis dengan <strong>Gula Lempeng</strong> — pemanis alami khas NTT.</p>
+                            <div class="natural-badge"><i class="fas fa-check-circle"></i> Best Seller!</div>
+                            <a href="#produk" class="btn-primary"><i class="fas fa-shopping-cart"></i> Pesan Sekarang</a>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+        </section>
+
+        <!-- SECTION TENTANG J-PEG -->
+        <section id="tentang" class="tentang-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Kenapa harus <span class="highlight">J-PEG?</span></h2>
+                    <p class="section-subtitle">Inovasi Jasuke dengan Gula Lempeng asli NTT</p>
+                </div>
+                <div class="tentang-grid">
+                    <div class="tentang-card">
+                        <div class="tentang-icon"><i class="fas fa-leaf"></i></div>
+                        <h3>100% Alami</h3>
+                        <p>Menggunakan Gula Lempeng asli NTT, pemanis alami tanpa bahan kimia</p>
+                    </div>
+                    <div class="tentang-card">
+                        <div class="tentang-icon"><i class="fas fa-heart"></i></div>
+                        <h3>Rasa Creamy</h3>
+                        <p>Perpaduan sempurna jagung manis, keju, dan saus gula lempeng yang lumer</p>
+                    </div>
+                    <div class="tentang-card">
+                        <div class="tentang-icon"><i class="fas fa-clock"></i></div>
+                        <h3>Praktis & Cepat</h3>
+                        <p>Pemesanan mudah via WhatsApp, siap antar atau take away</p>
+                    </div>
+                    <div class="tentang-card">
+                        <div class="tentang-icon"><i class="fas fa-tag"></i></div>
+                        <h3>Harga Terjangkau</h3>
+                        <p>Mulai dari Rp 7.000 - Rp 10.000, kualitas premium harga merakyat</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION PROFIL TIM -->
+        <section id="profil" class="section team">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-users"></i>Profil Tim</h2>
+                <p class="section-subtitle">Dibalik kelezatan J-PEG, ada 5 anak muda Kupang, NTT</p>
+                <div class="team-list" id="teamList"></div>
+            </div>
+        </section>
+
+        <!-- Modal Profil -->
+        <div id="profileModal" class="modal">
+            <span class="modal-close">&times;</span>
+            <div class="modal-container"><img class="modal-content" id="profileModalImg"></div>
+        </div>
+
+        <!-- SECTION PRODUK -->
+        <section id="produk" class="section produk">
+            <div class="container">
+                <h2 class="section-title"><i class="fas fa-box-open"></i> Menu Produk Kami</h2>
+                <p class="section-subtitle">Pilih varian favorit Anda!</p>
+                <div class="produk-grid">
+                    <div class="produk-card">
+                        <div class="produk-img" data-img="images/produkjasuke.png">
+                            <img src="images/produkjasuke.png" alt="Jasuke Biasa">
+                        </div>
+                        <div class="produk-info">
+                            <h3>Jasuke <span>Creamy Biasa</span></h3>
+                            <p>Jagung manis + keju + susu kental manis</p>
+                            <div class="price-badge">Rp 7.000</div>
+                            <button class="btn-wa-produk" data-produk="Jasuke Biasa" data-harga="7000"><i class="fab fa-whatsapp"></i> Pesan Sekarang</button>
+                        </div>
+                    </div>
+                    <div class="produk-card">
+                        <div class="produk-img" data-img="images/produkjpeg.jpeg">
+                            <img src="images/produkjpeg.jpeg" alt="J-PEG Creamy Pandan">
+                        </div>
+                        <div class="produk-info">
+                            <h3>J-PEG <span>Creamy</span></h3>
+                            <p>Jagung + saus pandan + keju + Gula Lempeng</p>
+                            <div class="price-badge premium">Rp 10.000</div>
+                            <button class="btn-wa-produk" data-produk="J-PEG Creamy Pandan" data-harga="10000"><i class="fab fa-whatsapp"></i> Pesan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Chatbot -->
+                <div class="chatbot-area" id="chatbotArea">
+                    <div class="chat-header" id="chatHeader"><i class="fab fa-whatsapp"></i> Tanya J-PEG Bot <i class="fas fa-chevron-down"></i></div>
+                    <div class="chat-body" id="chatBody">
+                        <div class="chat-message bot">Halo! Ada yang bisa dibantu? Klik tombol pesan untuk order via WA.</div>
+                        <div class="chat-input-group">
+                            <input type="text" id="chatInput" placeholder="Tanyakan harga atau varian...">
+                            <button id="chatSendBtn"><i class="fas fa-paper-plane"></i></button>
+                        </div>
+                        <div class="chat-note">*Admin akan respon via WhatsApp</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal Produk -->
+        <div id="produkModal" class="modal">
+            <span class="modal-close">&times;</span>
+            <div class="modal-container"><img class="modal-content" id="produkModalImg"></div>
+        </div>
+
+        <!-- SECTION GALERI -->
+        <section id="galeri" class="section galeri">
+    <div class="container">
+        <h2 class="section-title"><i class="fas fa-images"></i> Galeri Aktivitas</h2>
+        <div class="gallery-tabs">
+            <button class="tab-btn active" data-tab="produksi"><i class="fas fa-industry"></i> Produksi</button>
+            <button class="tab-btn" data-tab="penjualan"><i class="fas fa-store"></i> Penjualan</button>
+        </div>
+        <div id="produksi" class="gallery-grid active-tab"></div>
+        <div id="penjualan" class="gallery-grid"></div>
+    </div>
+</section>
+
+        <!-- Modal Galeri -->
+        <div id="galleryModal" class="modal">
+            <span class="modal-close">&times;</span>
+            <div class="modal-container"><img class="modal-content" id="galleryModalImg"></div>
+        </div>
+
+        <!-- KOMENTAR -->
+        <section class="komentar-wrapper">
+            <div class="container">
+                <div class="komentar-section">
+                    <h3><i class="fas fa-comment-dots"></i> Kirim Komentar atau Saran</h3>
+                    <form id="komentarForm">
+                        <div class="form-group"><input type="text" id="namaPengunjung" placeholder="Nama Anda" required></div>
+                        <div class="form-group"><textarea id="isiKomentar" rows="3" placeholder="Tulis komentar atau saran untuk J-PEG..." required></textarea></div>
+                        <button type="submit" class="btn-komentar"><i class="fas fa-paper-plane"></i> Kirim Komentar</button>
+                    </form>
+                    <div class="komentar-list">
+                        <h4><i class="fas fa-history"></i> Komentar Pengunjung</h4>
+                        <div id="komentarContainer"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col"><h4><i class="fas fa-seedling"></i> J-PEG</h4><p>Inovasi kuliner lokal NTT berbasis bahan alam. 
+                <br>Nikmati cita rasa Jasuke Creamy Pandan dengan manisnya</br>Gula Lempeng asli Nusa Tenggara Timur.</p></div>
+            <div class="footer-col"><h4><i class="fas fa-compass"></i> Navigasi</h4>
+                <ul><li><a href="#home"><i class="fas fa-home"></i> Beranda</a></li><li><a href="#tentang"><i class="fas fa-info-circle"></i> Tentang</a></li><li><a href="#profil"><i class="fas fa-users"></i> Profil Tim</a></li><li><a href="#produk"><i class="fas fa-box-open"></i> Produk</a></li><li><a href="#galeri"><i class="fas fa-images"></i> Galeri</a></li></ul>
+            </div>
+            <div class="footer-col"><h4><i class="fas fa-headset"></i> Kontak Kami</h4>
+                <p><i class="fab fa-whatsapp"></i> 0821-4480-3842</p>
+                <p><i class="fas fa-envelope"></i> olshopjpeg@gmail.com</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/jpeg_jasuke?igsh=MWJwemxqMmNpZHNodg==" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@akun_tiktok_anda" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 J-PEG NTT - Semua hak cipta dilindungi.</p></div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
