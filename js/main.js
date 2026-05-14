@@ -174,7 +174,7 @@ const teamMembers = [
     { 
         name: "Jannet J. D. Huwae", 
         role: "Divisi Desain & Branding (Admin IG)", 
-        desc: "Menggerakkan promosi dan penjualan di NTT, Khususnya Kota Kupang", 
+        desc: "Menggerakkan promosi dan penjualan di NTT, khususnya Kota Kupang", 
         img: "images/janet.jpeg" 
     },
     { 
