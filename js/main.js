@@ -537,4 +537,116 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }, 100);
     }
+
+    // ========== FLOATING CHATBOT ==========
+const chatFloatIcon = document.getElementById('chatFloatIcon');
+const chatFloatWindow = document.getElementById('chatFloatWindow');
+const chatFloatClose = document.getElementById('chatFloatClose');
+const chatFloatInput = document.getElementById('chatFloatInput');
+const chatFloatSendBtn = document.getElementById('chatFloatSendBtn');
+const chatFloatBody = document.getElementById('chatFloatBody');
+
+// Toggle chat window
+if (chatFloatIcon) {
+    chatFloatIcon.addEventListener('click', () => {
+        chatFloatWindow.classList.toggle('active');
+        // Hapus notifikasi
+        const notif = document.querySelector('.chat-notification');
+        if (notif) notif.style.display = 'none';
+    });
+}
+
+// Close chat window
+if (chatFloatClose) {
+    chatFloatClose.addEventListener('click', () => {
+        chatFloatWindow.classList.remove('active');
+    });
+}
+
+// Send message function
+function addFloatMessage(text, isUser = true) {
+    const messageDiv = document.createElement('div');
+    messageDiv.className = `chat-message ${isUser ? 'user' : 'bot'}`;
+    
+    if (isUser) {
+        messageDiv.innerHTML = `
+            <div class="chat-bubble">${escapeHtml(text)}</div>
+            <div class="chat-avatar">👤</div>
+        `;
+    } else {
+        messageDiv.innerHTML = `
+            <div class="chat-avatar">🤖</div>
+            <div class="chat-bubble">${escapeHtml(text)}</div>
+        `;
+    }
+    
+    chatFloatBody.appendChild(messageDiv);
+    chatFloatBody.scrollTop = chatFloatBody.scrollHeight;
+}
+
+// Bot response
+function getBotResponse(userMessage) {
+    const msg = userMessage.toLowerCase();
+    
+    if (msg.includes('harga')) {
+        return "💰 Harga J-PEG:\n• Jasuke Biasa: Rp 7.000\n• J-PEG Creamy Pandan: Rp 10.000";
+    } else if (msg.includes('varian') || msg.includes('rasa')) {
+        return "🍽️ Varian yang tersedia:\n• Jasuke Biasa (Jagung + Keju + SKM)\n• J-PEG Creamy Pandan (Jagung + Susu Pandan Gurih + Keju + Gula Lempeng Cair)";
+    } else if (msg.includes('gula lempeng')) {
+        return "🍃 Gula Lempeng adalah pemanis alami khas NTT, lebih sehat dan tidak menggunakan bahan kimia!";
+    } else if (msg.includes('alamat') || msg.includes('lokasi')) {
+        return "📍 Kami berlokasi di Kupang, NTT. Bisa pesan online via WhatsApp ya!";
+    } else if (msg.includes('order') || msg.includes('pesan')) {
+        return "📱 Untuk order, klik tombol 'Pesan Sekarang' di produk yang tersedia. Admin akan membalas via WhatsApp!";
+    } else if (msg.includes('terima kasih') || msg.includes('makasih')) {
+        return "Sama-sama! 😊 Senang bisa membantu. Jangan lupa order J-PEG ya!";
+    } else {
+        return "Terima kasih pertanyaannya! 😊 Untuk info lebih lanjut, silakan klik tombol 'Pesan Sekarang' atau hubungi admin via WhatsApp. Ada yang bisa saya bantu lagi?";
+    }
+}
+
+// Send message event
+if (chatFloatSendBtn && chatFloatInput) {
+    chatFloatSendBtn.addEventListener('click', () => {
+        const message = chatFloatInput.value.trim();
+        if (message === '') return;
+        
+        // Tampilkan pesan user
+        addFloatMessage(message, true);
+        chatFloatInput.value = '';
+        
+        // Tampilkan respon bot setelah delay
+        setTimeout(() => {
+            const response = getBotResponse(message);
+            addFloatMessage(response, false);
+        }, 500);
+    });
+    
+    chatFloatInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+            chatFloatSendBtn.click();
+        }
+    });
+}
+
+// ========== SCROLL TO TOP BUTTON ==========
+const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+        scrollTopBtn.classList.add('show');
+    } else {
+        scrollTopBtn.classList.remove('show');
+    }
+});
+
+if (scrollTopBtn) {
+    scrollTopBtn.addEventListener('click', () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+}
+
 });

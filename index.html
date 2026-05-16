@@ -57,7 +57,7 @@
         <section id="home" class="banner-carousel">
             <div class="carousel-container">
                 <div class="carousel-slides" id="carouselSlides">
-                    <div class="carousel-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/coursel9.png');">
+                    <div class="carousel-slide active" style="background-image: url('images/coursel9.png');">
                         <div class="carousel-content">
                             <span class="badge"><i class="fas fa-leaf"></i> Varian Biasa</span>
                             <h1>Jasuke  <span class="highlight"> Jagung Susu Keju</span></h1>
@@ -66,7 +66,7 @@
                             <a href="#produk" class="btn-primary"><i class="fas fa-shopping-cart"></i> Lihat Produk</a>
                         </div>
                     </div>
-                    <div class="carousel-slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/coursel1.png');">
+                    <div class="carousel-slide active" style="background-image: url('images/coursel1.png');">
                         <div class="carousel-content">
                             <span class="badge"><i class="fas fa-leaf"></i> Varian Spesial</span>
                             <h1>J-PEG<span class="highlight"> Jasuke Creamy Pandan Ekstra Gula Lempeng</span></h1>
@@ -158,20 +158,42 @@
                         </div>
                     </div>
                 </div>
-                <!-- Chatbot -->
-                <div class="chatbot-area" id="chatbotArea">
-                    <div class="chat-header" id="chatHeader"><i class="fab fa-whatsapp"></i> Tanya J-PEG Bot <i class="fas fa-chevron-down"></i></div>
-                    <div class="chat-body" id="chatBody">
-                        <div class="chat-message bot">Halo! Ada yang bisa dibantu? Klik tombol pesan untuk order via WA.</div>
-                        <div class="chat-input-group">
-                            <input type="text" id="chatInput" placeholder="Tanyakan harga atau varian...">
-                            <button id="chatSendBtn"><i class="fas fa-paper-plane"></i></button>
-                        </div>
-                        <div class="chat-note">*Admin akan respon via WhatsApp</div>
+
+            <!-- FLOATING CHATBOT + SCROLL TO TOP -->
+        <div class="floating-container">
+            <!-- Tombol Scroll to Top (panah ke atas) -->
+            <button class="scroll-top-btn" id="scrollTopBtn">
+                <i class="fas fa-chevron-up"></i>
+            </button>
+            
+            <!-- Floating Chat Icon -->
+            <div class="chat-float-icon" id="chatFloatIcon">
+                <i class="fa-regular fa-message"></i>   <!-- Icon message alternatif -->
+                <span class="chat-notification">1</span>
+            </div>
+            
+            <!-- Chat Window (muncul saat icon diklik) -->
+            <div class="chat-float-window" id="chatFloatWindow">
+                <div class="chat-float-header">
+                    <div class="chat-float-title">
+                        <i class="fab fa-regular fa-message"></i> Tanya J-PEG Bot
+                    </div>
+                    <button class="chat-float-close" id="chatFloatClose">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                <div class="chat-float-body" id="chatFloatBody">
+                    <div class="chat-message bot">
+                        <div class="chat-avatar">🤖</div>
+                        <div class="chat-bubble">Halo! 👋 Ada yang bisa saya bantu?<br>Tanyakan tentang harga, varian, atau cara order ya!</div>
                     </div>
                 </div>
+                <div class="chat-float-footer">
+                    <input type="text" id="chatFloatInput" placeholder="Ketik pesan Anda...">
+                    <button id="chatFloatSendBtn"><i class="fas fa-paper-plane"></i></button>
+                </div>
             </div>
-        </section>
+        </div>
 
         <!-- Modal Produk -->
         <div id="produkModal" class="modal">
@@ -232,7 +254,7 @@
                     <a href="https://www.instagram.com/jpeg_jasuke?igsh=MWJwemxqMmNpZHNodg==" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-instagram"></i>
                     </a>
-                    <a href="https://www.tiktok.com/@akun_tiktok_anda" target="_blank" rel="noopener noreferrer">
+                    <a href="https://www.tiktok.com/@jpeg_thebest?_r=1&_t=ZS-96OvwS7FDcX" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-tiktok"></i>
                     </a>
                 </div>
